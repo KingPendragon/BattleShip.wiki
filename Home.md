@@ -1,9 +1,9 @@
 ### Welcome to the BattleShip wiki!
 
-## Team and Title Details
-# Game Tile: Battleships
+**Team and Title Details**
+**Game Tile: Battleships**
 
-# Contributors:
+**Contributors:**
 * Dimitrija Lakovski
 * Abhishek Mishra 
 * Guillaume Dinys Monvoisin
