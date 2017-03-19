@@ -1,5 +1,5 @@
-**Team and Title Details**
-**Game Tile: Battleships**
+# **Team and Title Details**
+# **Game Tile: Battleships**
 
 Lab : Thursday (8:30 AM)
 Team Number : 02
