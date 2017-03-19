@@ -9,5 +9,7 @@ We have one more amazing feature I this game, that is the “Hall of Fame” in 
 
 Now when the game is in progress, we analysed all the possible outcomes and made a conclusion that there are three possible outcomes, which are either the player wins, the player loses or the game is paused.
 Once the player wins the game, a screen will appear which will allow that player to enter their details and once the player is done with that part, the hall of fame screen will appear to let that player know where is stands amongst their competitors. After that, the game will take the player to the main menu from where the player can start playing the game again or quit it.
+
 The other possibility is that the player loses the game. In this case, the game will take that player directly to the main menu from where they can restart the game or quit it if they want to.
+
 While the game is in progress and if the player decides to pause the game due to some reasons, they will be provided with an opportunity to resume the game or they can also restart it which will take them to the main menu.
