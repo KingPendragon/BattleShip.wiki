@@ -1,4 +1,4 @@
-**Team and Title Details**   
+# **Team and Title Details**   
 **Game Tile: Battleships**
 
 Lab : Thursday (8:30 AM)
