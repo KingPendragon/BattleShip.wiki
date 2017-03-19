@@ -1,4 +1,4 @@
-[[Images/Game Screens and flow]]
+[[Images/Game Screens and flow.png]]
 
 As you can see that I have a lot of boxes and arrows points towards different boxes in the diagram, which is why in this section of the document I will explain game screens and how do they flow as soon as you have started the game application. 
 First, whenever a user starts a game application, they encounter the opening credits (which is also known as game introduction screen) just so to be familiar with the idea behind that game. Once the introduction if finished, the game takes the user to the main menu of the game automatically. 
