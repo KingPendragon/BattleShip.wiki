@@ -18,7 +18,7 @@ Main Menu.
 ## Exit
 This will allow the user to close the game and stop playing it.
 
-# Paying the Game
+# Playing the Game
 ![](https://camo.githubusercontent.com/7d1cb74bef08c6acecf8afcf1ff4e6b06a423192/687474703a2f2f74776f746f7765727367616d65732e636f6d2f73637265656e73686f74732f626174746c65736869702f626174746c65736869702d73637265656e73686f74332e6a7067)
 
 When the game begin there are two sets of grids 10 x 10 grids one for the player and one for the opponent
