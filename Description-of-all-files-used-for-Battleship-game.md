@@ -1,6 +1,9 @@
-Battleship directory
+**Battleship directory**
+
 Bin – The folder all the file need to create the game is placed when compiled
+
 build.sh – The executable file which is ran to compile the game
+
 clean.sh – The executable file to clean resources used by the game ???
 contributors.txt - 
 lib – Contain the library of SwinGame
