@@ -6,5 +6,4 @@ The BattleShip task code was assigned to us in VB.NET language and of the most i
 
 So the tool I selected to convert code from VB.NET to C Sharp is **SharpDevelop**.
 
-
-
+One of the major reasons why I chose this tool for code language conversion is because of the fact that SharpDevelop let you convert the whole project from VB.NET to C Sharp and you do not have to worry about converting each and every single file one at a time. 
