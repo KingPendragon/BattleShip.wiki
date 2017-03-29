@@ -6,3 +6,5 @@
 
 ## Dinys Monvoisin
 1. The ship ships can only be placed vertically when pressing the random button but when trying to switch to vertical position by click on the up arrow it does not respond by turning the ships
+2. When you select a ship from the side and then click on another ship on the screen it completely remove the ships. Instead it should only leave the ship to its current state as this may create confusion to the player.
+
