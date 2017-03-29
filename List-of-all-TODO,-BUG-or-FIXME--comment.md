@@ -1,7 +1,7 @@
 **The document below is a list of comments found in the VB code base and brief description about what need to be done:**
 
 ## DeploymentController.vb 
-### ## There are additional buttons that are missing that need to be added to the source code.
+###There are additional buttons that are missing that need to be added to the source code.
 
 FIXME: Under the comment of 'Calculate the row/col clicked
 Documentation provided to fix:
@@ -11,7 +11,7 @@ Documentation provided to fix:
 'SwinGame.DrawText("U/D", Color.White, GameFont("Menu"), UP_DOWN_BUTTON_LEFT, TOP_BUTTONS_TOP)
 'SwinGame.DrawText("L/R", Color.Gray, GameFont("Menu"), LEFT_RIGHT_BUTTON_LEFT, TOP_BUTTONS_TOP)
 
-### ### Add the text for the screen showing the player's fleet of ships
+###Add the text for the screen showing the player's fleet of ships
 
 FIXME: Under the comment of 'DrawShips
 'SwinGame.FillRectangle(Color.LightBlue, SHIPS_LEFT, SHIPS_TOP + i * SHIPS_HEIGHT, SHIPS_WIDTH, SHIPS_HEIGHT)
