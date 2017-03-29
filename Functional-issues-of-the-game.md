@@ -10,4 +10,4 @@
 
 ## Abhishek Mishra
 1. When the game was running, the splash sound kept repeating at one stage during the time when there wasn't any move being made.
-
+2. One of the other issues that I found out is that when we click the mouse button multiple times in quick succession, the game hangs for a while and takes you to the main menu directly which basically means that you have lost the game already and you haven't been notified which is a major issue.
