@@ -12,4 +12,7 @@
 1. The ship ships can only be placed vertically when pressing the random button but when trying to switch to vertical position by click on the up arrow it does not respond by turning the ships
 2. When you select a ship from the side and then click on another ship on the screen it completely remove the ships. Instead it should only leave the ship to its current state as this may create confusion to the player.
 
+## Dimitrija Lakovski
+1. The ships Cannot be placed anywhere in the Grid, They only go to certain spaces and if you try to move them too much they just do not show up.
 
+2. There is no turn based system while playing the game and testing it i could just spam attacks.
