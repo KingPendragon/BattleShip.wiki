@@ -1,12 +1,12 @@
 **Abhishek:**
 
-GameResources.cs
-GameController.cs
-BattleShipsGame.cs
-Tile.cs
-ISeaGrid.cs
-AIHardPlayer.cs
-AIOption.cs
+* GameResources.cs
+* GameController.cs
+* BattleShipsGame.cs
+* Tile.cs
+* ISeaGrid.cs
+* AIHardPlayer.cs
+* AIOption.cs
 
 **Dinys:**
 
