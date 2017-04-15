@@ -10,30 +10,30 @@
 
 **Dinys:**
 
-HighScoreController.cs
-MenuController.cs
-Player.cs
-TileView.cs
-GameLogic.cs
-AIMediumPlayer.cs
-ResultOfAttack.cs
+* HighScoreController.cs
+* MenuController.cs
+* Player.cs
+* TileView.cs
+* GameLogic.cs
+* AIMediumPlayer.cs
+* ResultOfAttack.cs
 
 **Samuel:**
 
-DeploymentController.cs
-UtilityFunctions.cs
-SeaGrid.cs
-AttackResult.cs
-GameState.cs
-EndingGameController.cs
+* DeploymentController.cs
+* UtilityFunctions.cs
+* SeaGrid.cs
+* AttackResult.cs
+* GameState.cs
+* EndingGameController.cs
 
 **Dimitrija:**
 
-DiscoveryController.cs
-AIPlayer.cs
-Ship.cs
-Direction.cs
-SeaGridAdapter.cs
-ShipName.cs
+* DiscoveryController.cs
+* AIPlayer.cs
+* Ship.cs
+* Direction.cs
+* SeaGridAdapter.cs
+* ShipName.cs
 
 
