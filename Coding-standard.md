@@ -1,5 +1,5 @@
 **Functions**
- *Include non-standard functions with 'using' if you intend to use them more than once.
+* Include non-standard functions with 'using' if you intend to use them more than once.
  *A non-standard function that is only being used once should have full namespace qualifications (i.e. System.DateTime.Now).
 
 **Casing and Naming**
