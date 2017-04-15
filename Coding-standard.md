@@ -21,6 +21,7 @@
 * Don't write more than one statement or declaration on a single line.
 * Place a blank line between method definitions and property definitions.
 * Place the curved brackets surrounding methods, classes, etc. on their own line to clearly denote sections.
+
 **Typing**
 * Don't rely on a variable's name to denote its type.
 * Use int instead of unsigned types.
