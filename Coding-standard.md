@@ -1,8 +1,8 @@
-Functions
-Include non-standard functions with 'using' if you intend to use them more than once.
-A non-standard function that is only being used once should have full namespace qualifications (i.e. System.DateTime.Now).
+**Functions**
+ *Include non-standard functions with 'using' if you intend to use them more than once.
+ *A non-standard function that is only being used once should have full namespace qualifications (i.e. System.DateTime.Now).
 
-Casing and Naming
+**Casing and Naming**
 Be consistent with casing.
 Use different naming conventions or cases for variables, constants and methods.
 Typically, variables are written with underscores in place of spaces or in camel case (i.e. my_variable or myVariable, not myvariable).
